@@ -1,0 +1,20 @@
+🔍 Verificando: https://www.python.org
+✅ Estado OK: 200
+📄 Título encontrado: 'Welcome to Python.org'
+🧠 Palabras clave extraídas de la URL: 'python'
+📊 Puntuación de coherencia: 100/100
+✅ El enlace y el título tienen buena coherencia.
+
+--------------------------------------------------
+
+🔍 Verificando: https://pypi.org/project/beautifulsoup4/
+✅ Estado OK: 200
+📄 Título encontrado: 'beautifulsoup4 · PyPI'
+🧠 Palabras clave extraídas de la URL: 'pypi project beautifulsoup4'
+📊 Puntuación de coherencia: 100/100
+✅ El enlace y el título tienen buena coherencia.
+
+--------------------------------------------------
+
+🔍 Verificando: https://thispagedoesnotexist123.com
+❌ Error de conexión. No se pudo acceder a la URL: HTTPSConnectionPool(host='thispagedoesnotexist123.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001980A936570>: Failed to resolve 'thispagedoesnotexist123.com' ([Errno 11001] getaddrinfo failed)"))
